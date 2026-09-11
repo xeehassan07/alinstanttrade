@@ -5,7 +5,6 @@
       <stop offset="100%" stop-color="#1d4ed8"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="14" fill="#ffffff"/>
-  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
-  <text x="50%" y="50%" dy="0.36em" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="32" font-weight="700" fill="url(#g)">S</text>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <text x="50%" y="50%" dy="0.36em" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="32" font-weight="700" fill="#ffffff">S</text>
 </svg>

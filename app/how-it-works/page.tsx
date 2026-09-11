@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { howItWorksPage } from "@/lib/content";
+import { openGraphImage } from "@/lib/site";
 import { HowItWorksJsonLd } from "@/components/JsonLd";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: howItWorksPage.meta.description,
   alternates: { canonical: "/how-it-works" },
   openGraph: {
+    ...openGraphImage,
     title: howItWorksPage.meta.title,
     description: howItWorksPage.meta.description,
     url: "/how-it-works",

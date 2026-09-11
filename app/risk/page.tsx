@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { legalPages } from "@/lib/content";
+import { openGraphImage } from "@/lib/site";
 import LegalPage from "@/components/LegalPage";
 
 export const metadata: Metadata = {
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   description: legalPages.risk.meta.description,
   alternates: { canonical: "/risk" },
   openGraph: {
+    ...openGraphImage,
     title: legalPages.risk.meta.title,
     description: legalPages.risk.meta.description,
     url: "/risk",

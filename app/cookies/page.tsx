@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { legalPages } from "@/lib/content";
+import { openGraphImage } from "@/lib/site";
 import LegalPage from "@/components/LegalPage";
 
 export const metadata: Metadata = {
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   description: legalPages.cookies.meta.description,
   alternates: { canonical: "/cookies" },
   openGraph: {
+    ...openGraphImage,
     title: legalPages.cookies.meta.title,
     description: legalPages.cookies.meta.description,
     url: "/cookies",

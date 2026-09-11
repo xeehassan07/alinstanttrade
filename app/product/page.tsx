@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { productPage } from "@/lib/content";
+import { openGraphImage } from "@/lib/site";
 import { ProductJsonLd } from "@/components/JsonLd";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: productPage.meta.description,
   alternates: { canonical: "/product" },
   openGraph: {
+    ...openGraphImage,
     title: productPage.meta.title,
     description: productPage.meta.description,
     url: "/product",

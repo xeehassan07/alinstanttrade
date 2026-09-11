@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { reviewArticle } from "@/lib/content";
+import { openGraphImage } from "@/lib/site";
 import { ReviewArticleJsonLd } from "@/components/JsonLd";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: reviewArticle.meta.description,
   alternates: { canonical: "/solid-warreture-review" },
   openGraph: {
+    ...openGraphImage,
     title: reviewArticle.meta.title,
     description: reviewArticle.meta.description,
     url: "/solid-warreture-review",
