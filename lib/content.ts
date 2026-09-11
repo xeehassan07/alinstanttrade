@@ -80,25 +80,6 @@ export const whatIs = {
   ],
 } as const;
 
-export const audience = {
-  eyebrow: "Who it's for",
-  title: "Made for people who'd rather not live in front of a screen",
-  body: "If the first column sounds like you, you're in the right place. If the second rings truer, we'll tell you straight - this isn't the right fit.",
-  forLabel: "This is for you if",
-  notForLabel: "Not for you if",
-  forYou: [
-    "You want market exposure but can't watch charts all day.",
-    "You'd rather set your rules once and let the platform watch the markets for you.",
-    "You want clear signals so you can trade yourself, on your own schedule.",
-    "You're done with hidden fees and surprises when you withdraw.",
-  ],
-  notForYou: [
-    "You're after guaranteed returns. Nobody can honestly promise those.",
-    "You'd rather hand over every decision and not take responsibility for your trades.",
-    "You can't afford to lose what you deposit. Trading carries real risk.",
-  ],
-} as const;
-
 export const steps: Step[] = [
   {
     title: "Create your account",

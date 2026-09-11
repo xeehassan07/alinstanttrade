@@ -4,7 +4,6 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import TrustBar from "@/components/TrustBar";
 import WhatIs from "@/components/WhatIs";
-import Audience from "@/components/Audience";
 import HowItWorks from "@/components/HowItWorks";
 import Markets from "@/components/Markets";
 import Features from "@/components/Features";
@@ -32,7 +31,6 @@ export default function Home() {
         <Hero />
         <TrustBar />
         <WhatIs />
-        <Audience />
         <HowItWorks />
         <Markets />
         <Features />
