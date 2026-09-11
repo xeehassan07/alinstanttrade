@@ -4,9 +4,24 @@ import { useState } from "react";
 import { registerPage } from "@/lib/content";
 import CountrySelect from "./CountrySelect";
 
+const LEAD_ENDPOINT = "https://quantryxtech.com/homeMailAction.php";
+
 const inputCls =
   "w-full rounded-xl border border-border bg-white px-4 py-3.5 text-[15px] text-foreground placeholder:text-muted/50 outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/20";
 const labelCls = "mb-2 block text-sm font-medium text-foreground";
+
+const ERROR_HINTS = [
+  "error",
+  "failed",
+  "fail",
+  "invalid",
+  "required",
+  "incorrect",
+  "not found",
+  "try again",
+  "already exists",
+  "not valid",
+];
 
 function ShieldIcon() {
   return (
@@ -25,56 +40,109 @@ function ShieldIcon() {
   );
 }
 
-function CheckIcon() {
-  return (
-    <svg
-      className="mx-auto h-12 w-12 text-emerald-600"
-      viewBox="0 0 20 20"
-      fill="currentColor"
-      aria-hidden
-    >
-      <path
-        fillRule="evenodd"
-        d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-        clipRule="evenodd"
-      />
-    </svg>
-  );
+function parseJson(raw: string): Record<string, unknown> | null {
+  try {
+    const value = JSON.parse(raw);
+    return value && typeof value === "object" ? value : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Returns a human-readable error message, or null when the response looks
+ * like a success. Handles JSON error payloads, plain-text and HTML error
+ * bodies from the mail endpoint.
+ */
+function readError(raw: string, ok: boolean): string | null {
+  const json = parseJson(raw);
+
+  if (json) {
+    const error =
+      typeof json.error === "string" && json.error.trim()
+        ? json.error.trim()
+        : null;
+    const failed =
+      json.success === false ||
+      json.status === "error" ||
+      json.status === "failed" ||
+      json.status === "fail";
+
+    if (error) return error;
+    if (failed) {
+      return typeof json.message === "string" && json.message.trim()
+        ? json.message.trim()
+        : "The request was not accepted. Please try again.";
+    }
+    return null;
+  }
+
+  const text = raw.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+
+  if (!ok) {
+    return text || "Something went wrong. Please try again in a moment.";
+  }
+
+  const lower = text.toLowerCase();
+  if (ERROR_HINTS.some((hint) => lower.includes(hint))) {
+    return text;
+  }
+
+  return null;
 }
 
 export default function RegisterForm() {
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState<"idle" | "submitting" | "error">(
+    "idle",
+  );
+  const [errorMessage, setErrorMessage] = useState("");
 
-  function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
-    // Native HTML validation (required fields, email type and the consent
-    // checkbox) runs before this handler. Wire this to your CRM or backend.
+  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    setSubmitted(true);
-  }
+    setStatus("submitting");
+    setErrorMessage("");
 
-  if (submitted) {
-    return (
-      <div className="rounded-2xl border border-border bg-white px-6 py-14 text-center shadow-sm sm:px-10">
-        <CheckIcon />
-        <h2 className="mt-5 text-2xl font-bold tracking-tight text-foreground">
-          {registerPage.success.title}
-        </h2>
-        <p className="mx-auto mt-3 max-w-sm text-muted">
-          {registerPage.success.body}
-        </p>
-        <a
-          href="/"
-          className="mt-7 inline-flex items-center justify-center rounded-xl bg-accent px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-accent-2"
-        >
-          {registerPage.success.back}
-        </a>
-      </div>
-    );
+    const data = new FormData(event.currentTarget);
+    const payload = new URLSearchParams({
+      firstName: String(data.get("first_name") ?? ""),
+      lastName: String(data.get("last_name") ?? ""),
+      email: String(data.get("email") ?? ""),
+      phone: String(data.get("phone") ?? ""),
+      offerName: "solidwarranture-site",
+    });
+
+    try {
+      const res = await fetch(LEAD_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: payload.toString(),
+      });
+
+      const raw = await res.text();
+      const error = readError(raw, res.ok);
+
+      if (error) {
+        setErrorMessage(error);
+        setStatus("error");
+        return;
+      }
+
+      window.location.href = "/thank-you";
+    } catch {
+      setErrorMessage("Network error. Please check your connection and try again.");
+      setStatus("error");
+    }
   }
 
   return (
     <div className="rounded-2xl border border-border bg-white p-6 shadow-sm sm:p-10">
       <form onSubmit={handleSubmit} className="space-y-6">
+        {status === "error" ? (
+          <p className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-700">
+            {errorMessage}
+          </p>
+        ) : null}
+
         <div className="grid gap-6 sm:grid-cols-2">
           <div>
             <label htmlFor="first_name" className={labelCls}>
@@ -139,38 +207,30 @@ export default function RegisterForm() {
           </div>
         </div>
 
-        <div className="flex items-start gap-3">
-          <input
-            id="consent"
-            name="consent"
-            type="checkbox"
-            required
-            className="mt-0.5 h-4 w-4 shrink-0 rounded border-border accent-accent"
-          />
-          <label htmlFor="consent" className="text-sm leading-relaxed text-muted">
-            {registerPage.consent.prefix}
-            <a
-              href={registerPage.consent.privacy.href}
-              className="font-medium text-accent hover:underline"
-            >
-              {registerPage.consent.privacy.label}
-            </a>
-            {registerPage.consent.middle}
-            <a
-              href={registerPage.consent.terms.href}
-              className="font-medium text-accent hover:underline"
-            >
-              {registerPage.consent.terms.label}
-            </a>
-            {registerPage.consent.suffix}
-          </label>
-        </div>
+        <p className="text-sm leading-relaxed text-muted">
+          {registerPage.consent.prefix}
+          <a
+            href={registerPage.consent.privacy.href}
+            className="font-medium text-accent hover:underline"
+          >
+            {registerPage.consent.privacy.label}
+          </a>
+          {registerPage.consent.middle}
+          <a
+            href={registerPage.consent.terms.href}
+            className="font-medium text-accent hover:underline"
+          >
+            {registerPage.consent.terms.label}
+          </a>
+          {registerPage.consent.suffix}
+        </p>
 
         <button
           type="submit"
-          className="w-full rounded-xl bg-accent px-7 py-3.5 text-base font-semibold text-white shadow-sm transition-colors hover:bg-accent-2"
+          disabled={status === "submitting"}
+          className="w-full rounded-xl bg-accent px-7 py-3.5 text-base font-semibold text-white shadow-sm transition-colors hover:bg-accent-2 disabled:cursor-not-allowed disabled:opacity-60"
         >
-          {registerPage.submit}
+          {status === "submitting" ? "Submitting..." : registerPage.submit}
         </button>
       </form>
 

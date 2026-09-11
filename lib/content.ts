@@ -705,6 +705,19 @@ export const registerPage = {
   },
 } as const;
 
+export const thankYouPage = {
+  meta: {
+    title: "Thank you for signing up",
+    description:
+      "Your details are in. A member of our team will contact you shortly to finish setting up your Solid Warranture account.",
+  },
+  eyebrow: "Thank you",
+  h1: "Your details are in",
+  lead:
+    "Thanks for getting in touch. A member of our team will contact you shortly to finish setting up your account.",
+  cta: { label: "Back to home", href: "/" },
+} as const;
+
 export const productPage = {
   meta: {
     title: "Solid Warranture Product - Core Features, Live Data & Advanced Tools",
