@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     absolute: "Solid Warranture | AI-Powered Automated Trading Platform",
   },
   description:
-    "Solid Warranture is an AI-powered automated trading platform for crypto, forex, stocks, commodities and indices, with automated market analysis, transparent pricing and 24/7 support.",
+    "Solid Warranture is an AI-powered automated trading platform. Automate trading across crypto, forex, stocks, commodities and indices with transparent fees and 24/7 support.",
 };
 
 export default function Home() {
