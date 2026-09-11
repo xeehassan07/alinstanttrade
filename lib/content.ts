@@ -242,17 +242,17 @@ export const reviews = {
     {
       quote:
         "The onboarding was genuinely simple - I opened an account and placed my first trade the same evening.",
-      name: "Client, United Kingdom",
+      name: "Simon, United Kingdom",
     },
     {
       quote:
         "I like that the fees are shown before I confirm. No surprises at the end of the month.",
-      name: "Client, Australia",
+      name: "James, Australia",
     },
     {
       quote:
         "The AI signals help me spot setups, but I stay in control of every position. That is exactly what I wanted.",
-      name: "Client, Canada",
+      name: "Larry, Canada",
     },
   ],
 } as const;
