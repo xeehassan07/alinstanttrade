@@ -712,10 +712,35 @@ export const thankYouPage = {
       "Your details are in. A member of our team will contact you shortly to finish setting up your Solid Warranture account.",
   },
   eyebrow: "Thank you",
-  h1: "Your details are in",
+  h1: "You're all set",
   lead:
     "Thanks for getting in touch. A member of our team will contact you shortly to finish setting up your account.",
   cta: { label: "Back to home", href: "/" },
+  secondaryCta: { label: "See how it works", href: "/how-it-works" },
+  nextTitle: "What happens next",
+  nextIntro: "Here's what you can expect while we get your account ready.",
+  nextSteps: [
+    {
+      title: "We review your details",
+      text: "Our team checks your application and gets your account ready, usually within a few hours.",
+    },
+    {
+      title: "A specialist contacts you",
+      text: "A real person reaches out by phone or email to guide you through the next step.",
+    },
+    {
+      title: "Verify your identity",
+      text: "A quick KYC check keeps your account secure from the first day.",
+    },
+    {
+      title: "Fund and start trading",
+      text: "Add trading capital and go live across crypto, forex, stocks, commodities and indices.",
+    },
+  ],
+  support: {
+    title: "Need a hand?",
+    text: "Our support team is here 24/7. If you have any questions before we reach you, just get in touch.",
+  },
 } as const;
 
 export const productPage = {
