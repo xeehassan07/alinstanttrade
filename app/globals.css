@@ -52,10 +52,12 @@ h3 {
   font-family: var(--font-display);
 }
 
-/* TradingView single-quote widgets set an inline height when they load, which
-   overrides the container style. Let the card size to its content instead. */
+/* TradingView single-quote widgets force their iframe to 126px, which leaves
+   blank space below the visible quote. Crop the widget to a snug height and
+   clip the leftover space instead of letting the card stretch. */
 .tradingview-widget-container {
-  height: fit-content !important;
+  height: 100px !important;
+  overflow: hidden;
 }
 
 /* Very subtle top fade for the hero - keeps the page light and airy. */
