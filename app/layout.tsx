@@ -71,6 +71,9 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
+  verification: {
+    google: "NKxixBzkf1JgcdAetVJ2X9Q9ZLfISJcoqajdXbKujLo",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
