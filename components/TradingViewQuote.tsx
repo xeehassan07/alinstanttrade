@@ -43,7 +43,7 @@ export default function TradingViewQuote({ symbol }: { symbol: string }) {
   return (
     <div
       ref={containerRef}
-      className="tradingview-widget-container h-[100px]"
+      className="tradingview-widget-container h-[126px]"
     />
   );
 }
