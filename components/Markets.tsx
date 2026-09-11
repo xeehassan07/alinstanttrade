@@ -15,12 +15,7 @@ export default function Markets() {
         <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {markets.items.map((item) => (
             <Card key={item.symbol}>
-              <h3 className="text-sm font-semibold text-foreground">
-                {item.name}
-              </h3>
-              <div className="mt-3">
-                <TradingViewQuote symbol={item.symbol} />
-              </div>
+              <TradingViewQuote symbol={item.symbol} />
             </Card>
           ))}
         </div>
