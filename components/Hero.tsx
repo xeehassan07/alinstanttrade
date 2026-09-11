@@ -13,7 +13,7 @@ export default function Hero() {
               {hero.eyebrow}
             </span>
 
-            <h1 className="mt-6 text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+            <h1 className="mt-6 text-[2.5rem] font-bold leading-tight tracking-tight text-foreground">
               {hero.h1}
             </h1>
 
