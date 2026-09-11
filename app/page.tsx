@@ -15,9 +15,11 @@ import Cta from "@/components/Cta";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "AI Trading Platform for Automated Trading",
+  title: {
+    absolute: "Solid Warranture | AI-Powered Automated Trading Platform",
+  },
   description:
-    "Solid Warranture is an AI trading platform for automated trading across crypto, forex, stocks, commodities and indices, with automated market analysis, transparent pricing and 24/7 support.",
+    "Solid Warranture is an AI-powered automated trading platform for crypto, forex, stocks, commodities and indices, with automated market analysis, transparent pricing and 24/7 support.",
 };
 
 export default function Home() {

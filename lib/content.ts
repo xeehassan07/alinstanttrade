@@ -34,7 +34,7 @@ export const nav = {
 
 export const hero = {
   eyebrow: "AI trading platform",
-  h1: "Automate Trading With the AI-Powered Automated Trading Platform",
+  h1: "Solid Warranture: The AI-Powered Automated Trading Platform",
   lead:
     "Automated market analysis watches crypto, forex, stocks, commodities and indices around the clock, flags the setups and runs the busywork. You're still in control of every trade.",
   sub:
