@@ -138,7 +138,7 @@ export function PageJsonLd({ pathname = "/" }: { pathname?: string }) {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": `${siteUrl}/#service`,
-    name: "Solid Warranture AI-assisted trading platform",
+    name: "Solid Warranture AI trading platform",
     description: definition.long,
     serviceType: "Online trading platform",
     provider: { "@id": `${siteUrl}/#organization` },

@@ -17,8 +17,8 @@ export type Step = { title: string; description: string };
 /** The definitional answer engines quote for "What is Solid Warranture?". */
 export const definition = {
   short:
-    "Solid Warranture is an AI-assisted multi-market trading platform for cryptocurrency, forex, stocks, commodities and indices, with transparent pricing and institutional-grade security.",
-  long: "Solid Warranture is an AI-assisted trading platform where you can trade cryptocurrency, forex, stocks, commodities and indices from a single secure account. Machine-learning signals keep an eye on the markets and flag opportunities, but every trade stays in your hands - you set the risk limits, and the platform takes care of order execution, volatility alerts and portfolio monitoring. Fees are shown before you commit, support is there around the clock, and your data is protected with two-factor authentication and encryption.",
+    "Solid Warranture is an AI trading platform for automated trading across cryptocurrency, forex, stocks, commodities and indices, with transparent pricing and institutional-grade security.",
+  long: "Solid Warranture is an automated trading platform that brings cryptocurrency, forex, stocks, commodities and indices into a single secure account. The AI watches the markets around the clock, flags the setups and runs the busywork - order execution, volatility alerts and portfolio monitoring - so you can automate trading without handing over control. Every trade still needs your approval, and you set the risk limits. Fees are shown before you commit, support is available 24/7, and your data is protected with two-factor authentication and encryption.",
 } as const;
 
 export const nav = {
@@ -58,16 +58,16 @@ export const stats = [
 
 export const whatIs = {
   eyebrow: "What is Solid Warranture?",
-  title: "A smarter, cleaner way to access global markets",
+  title: "An AI trading platform that automates the busywork",
   body: definition.long,
   points: [
     {
-      title: "AI assistance, not autopilot",
-      text: "The AI points out opportunities and flags sharp moves, but nothing trades without you. You set the limits, and you stay in charge.",
+      title: "Automate trading, stay in control",
+      text: "The AI watches crypto, forex, stocks, commodities and indices around the clock and flags the setups for you. Nothing executes without your approval, so automation never means losing the wheel.",
     },
     {
       title: "One account, every market",
-      text: "Crypto, forex, stocks, commodities and indices in a single dashboard - no juggling half a dozen brokers or wallets.",
+      text: "Trade five asset classes from a single dashboard. No juggling a dozen brokers, wallets or logins.",
     },
     {
       title: "Transparent by default",
@@ -94,19 +94,19 @@ export const steps: Step[] = [
   {
     title: "Set your strategy",
     description:
-      "Trade manually or let the AI assistant suggest signals, then set your risk limits, alerts and watchlists.",
+      "Trade manually or switch on the AI trading signals, then set your risk limits, alerts and watchlists so the platform knows exactly how you want to trade.",
   },
   {
     title: "Monitor and withdraw",
     description:
-      "Keep an eye on the live dashboard and withdraw whenever you like - most withdrawals land in 1–3 business days.",
+      "Let the automated tools track the markets while you keep an eye on the dashboard, and withdraw whenever you like - most withdrawals land in 1–3 business days.",
   },
 ] as const;
 
 export const markets = {
   eyebrow: "Markets",
-  title: "Five asset classes, one platform",
-  body: "Spread your money across global markets without juggling several accounts. Live pricing, AI-assisted charts and one-tap execution on everything you trade.",
+  title: "Five asset classes, one automated trading platform",
+  body: "Automate trading across global markets without juggling several accounts. Live pricing, AI-assisted charts and one-tap execution on everything you trade.",
   items: [
     {
       name: "Cryptocurrency",
@@ -138,17 +138,17 @@ export const markets = {
 
 export const features = {
   eyebrow: "Platform features",
-  title: "Tools that do the heavy lifting",
-  body: "Solid Warranture pairs AI-assisted analysis with the controls professionals expect - so beginners can start with confidence and experts can move fast.",
+  title: "Automation tools that do the heavy lifting",
+  body: "Solid Warranture pairs AI trading signals with the risk controls professionals expect, so beginners can start with confidence and experts can move fast.",
   items: [
     {
-      title: "AI market signals",
-      text: "Machine-learning models watch volatility and price action around the clock and surface opportunities as clear, actionable signals - and they never place an order you didn't approve.",
+      title: "AI trading signals",
+      text: "Machine-learning models watch volatility and price action around the clock and surface opportunities as clear, actionable signals. They flag the setups, but they never place an order you did not approve.",
       icon: "spark",
     },
     {
       title: "Risk controls",
-      text: "Set stop-loss, take-profit and daily limits once, then let them do the worrying. A position that breaches your threshold can be closed automatically.",
+      text: "Set stop-loss, take-profit and daily limits once, then let the automation do the worrying. A position that breaches your threshold can be closed automatically.",
       icon: "shield",
     },
     {
@@ -209,11 +209,11 @@ export const security = {
 export const comparison = {
   eyebrow: "Why Solid Warranture",
   title: "Built to be different",
-  body: "Most trading platforms bury their fees and push beginners into risk they don't understand. Solid Warranture leans the other way - transparency and control come first.",
+  body: "Most trading platforms bury their fees and push beginners into risk they don't understand. Solid Warranture leans the other way - transparent pricing, built-in risk controls and an AI trading engine that stays under your command.",
   columns: ["Solid Warranture", "Traditional brokers", "Manual trading"],
   rows: [
     {
-      label: "AI-assisted signals",
+      label: "AI trading signals",
       values: ["Included", "Often limited", "Not available"],
       good: [true, false, false],
     },
@@ -223,7 +223,7 @@ export const comparison = {
       good: [true, false, false],
     },
     {
-      label: "Risk controls",
+      label: "Automated risk controls",
       values: ["Built in", "Partial", "Manual only"],
       good: [true, false, false],
     },
@@ -266,12 +266,22 @@ export const faqs: Faq[] = [
   {
     question: "What is Solid Warranture?",
     answer:
-      "Solid Warranture is an AI-assisted multi-market trading platform for cryptocurrency, forex, stocks, commodities and indices. It gives beginners and professionals one secure account, machine-learning market signals, transparent fees and built-in risk controls.",
+      "Solid Warranture is an AI trading platform and automated trading platform for cryptocurrency, forex, stocks, commodities and indices. It gives beginners and professionals one secure account, machine-learning market signals, transparent fees and built-in risk controls.",
+  },
+  {
+    question: "Is Solid Warranture an automated trading platform?",
+    answer:
+      "Yes. Solid Warranture is an automated trading platform that watches the markets, flags setups and runs the busywork such as order execution and alerts around the clock. Automation handles the repetitive parts, while you approve every trade and keep control of your capital.",
   },
   {
     question: "How does Solid Warranture work?",
     answer:
-      "You create an account, verify your identity, deposit funds, then choose to trade manually or follow AI-assisted signals. You set your own risk limits and can monitor and withdraw at any time from the dashboard.",
+      "You create an account, verify your identity, deposit funds, then choose to trade manually or follow AI trading signals. You set your own risk limits, and you can monitor and withdraw at any time from the dashboard.",
+  },
+  {
+    question: "Can I automate my trading on Solid Warranture?",
+    answer:
+      "Yes. You can automate the parts that take the most time - market monitoring, signal detection, alerts and order execution - by setting your strategy once. The AI flags opportunities and your risk controls close positions at the levels you choose, but you approve every trade.",
   },
   {
     question: "Which markets can I trade on Solid Warranture?",
@@ -291,7 +301,7 @@ export const faqs: Faq[] = [
   {
     question: "Do I need trading experience?",
     answer:
-      "No. Solid Warranture is designed for beginners with a simplified onboarding flow, tutorials and an AI assistant that helps surface opportunities. Experienced traders can use advanced tools instead.",
+      "No. Solid Warranture is designed for beginners with a simplified onboarding flow, tutorials and an AI trading assistant that helps surface opportunities. Experienced traders can use advanced tools instead.",
   },
   {
     question: "How do I withdraw my funds?",
@@ -304,9 +314,9 @@ export const faqs: Faq[] = [
       "No. Fees are displayed before you confirm any trade, there are no sign-up fees, and no hidden margins are applied to your positions.",
   },
   {
-    question: "How does the AI assistant work?",
+    question: "How does the AI trading assistant work?",
     answer:
-      "Machine-learning models analyse volatility and price action to generate trading signals and alerts. The AI assists your decisions - it does not place trades without your approval or override your risk limits.",
+      "Machine-learning models analyse volatility and price action to generate trading signals and alerts. The AI assists your decisions - it does not place trades without your approval or override the risk limits you set.",
   },
   {
     question: "Can I trade on my mobile phone?",
@@ -316,8 +326,8 @@ export const faqs: Faq[] = [
 ] as const;
 
 export const cta = {
-  title: "Ready to trade with clarity?",
-  body: "Open your account in minutes and trade across five global markets with AI-assisted signals, transparent pricing and risk controls that keep you in charge.",
+  title: "Ready to automate your trading?",
+  body: "Open your account in minutes and trade crypto, forex, stocks, commodities and indices with AI trading signals, transparent pricing and risk controls that keep you in charge.",
   primary: { label: "Open your account", href: "/register" },
   secondary: { label: "Read the FAQ", href: "#faq" },
 } as const;
@@ -1120,7 +1130,7 @@ export const riskDisclosure = {
 
 export const footer = {
   description:
-    "Solid Warranture is an AI-assisted multi-market trading platform for crypto, forex, stocks, commodities and indices.",
+    "Solid Warranture is an AI trading platform for automated trading across crypto, forex, stocks, commodities and indices.",
   columns: [
     {
       title: "Explore",

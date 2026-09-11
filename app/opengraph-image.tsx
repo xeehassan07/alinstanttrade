@@ -62,7 +62,7 @@ export default function OpenGraphImage() {
             maxWidth: "900px",
           }}
         >
-          <span>AI-assisted trading across</span>
+          <span>Automated trading across</span>
           <span style={{ color: "#2563eb" }}>five global markets</span>
         </div>
 
