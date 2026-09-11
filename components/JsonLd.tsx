@@ -124,7 +124,7 @@ export function PageJsonLd({ pathname = "/" }: { pathname?: string }) {
     "@type": "HowTo",
     name: "How to start trading on Solid Warranture",
     description:
-      "Open a Solid Warranture account, fund it, set your strategy and monitor and withdraw - in four steps.",
+      "Open a Solid Warranture account, fund it, choose how you trade and monitor and withdraw - in four steps.",
     totalTime: "PT5M",
     step: steps.map((step, i) => ({
       "@type": "HowToStep",

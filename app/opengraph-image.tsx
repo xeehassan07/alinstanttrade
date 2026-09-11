@@ -62,8 +62,8 @@ export default function OpenGraphImage() {
             maxWidth: "900px",
           }}
         >
-          <span>Automated trading across</span>
-          <span style={{ color: "#2563eb" }}>five global markets</span>
+          <span>AI-powered automated trading</span>
+          <span style={{ color: "#2563eb" }}>without reading charts all day</span>
         </div>
 
         <div
@@ -74,8 +74,8 @@ export default function OpenGraphImage() {
             maxWidth: "820px",
           }}
         >
-          Crypto, forex, stocks, commodities & indices - transparent pricing,
-          full risk control, 24/7 support.
+          Crypto, forex, equities & commodities - $250 minimum deposit, no
+          subscription fee, full control, 24/7 support.
         </div>
       </div>
     ),

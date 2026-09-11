@@ -19,7 +19,7 @@ export const site = {
   tagline: "AI trading platform",
 
   description:
-    "Solid Warranture is an AI-powered automated trading platform for crypto, forex, stocks, commodities and indices, with automated market analysis, transparent pricing and 24/7 support.",
+    "Solid Warranture is an AI-powered automated trading platform that monitors live market data 24/7 across crypto, forex, equities and commodities - then either places trades for you or hands you the signals to trade manually. $250 minimum deposit, no subscription fee.",
 
   /** Primary keyword + related terms for metadata and semantic markup. */
   keywords: [

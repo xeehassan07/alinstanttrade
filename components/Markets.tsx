@@ -21,7 +21,7 @@ export default function Markets() {
           body={markets.body}
         />
 
-        <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {markets.items.map((item, i) => (
             <Card key={item.name}>
               <div className="flex items-center justify-between">
@@ -43,13 +43,6 @@ export default function Markets() {
               </p>
             </Card>
           ))}
-
-          {/* Filler card to keep the 5-item grid balanced */}
-          <div className="flex items-center justify-center rounded-2xl border border-dashed border-border p-6">
-            <p className="text-center text-sm text-muted">
-              100+ markets across five asset classes, all in one account.
-            </p>
-          </div>
         </div>
       </Container>
     </section>
