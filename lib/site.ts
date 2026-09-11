@@ -11,7 +11,7 @@
 
 export const site = {
   /** Canonical production origin. Set NEXT_PUBLIC_SITE_URL in production. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://solid-warranture.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://warranturesolid.com",
 
   /** Brand name - keep the exact keyword "Solid Warranture" here. */
   name: "Solid Warranture",
@@ -38,7 +38,7 @@ export const site = {
   locale: "en_US",
 
   contact: {
-    email: "support@solid-warranture.com",
+    email: "support@warranturesolid.com",
     phone: "+44 20 0000 0000",
   },
 

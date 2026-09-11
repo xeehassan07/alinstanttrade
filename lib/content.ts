@@ -911,7 +911,7 @@ export const legalPages: Record<
     sections: [
       {
         title: "Who we are",
-        body: "Solid Warranture Ltd. is the data controller for the personal information described here. You can reach us at support@solid-warranture.com.",
+        body: "Solid Warranture Ltd. is the data controller for the personal information described here. You can reach us at support@warranturesolid.com.",
       },
       {
         title: "Information we collect",
