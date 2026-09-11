@@ -34,7 +34,7 @@ export const nav = {
 
 export const hero = {
   eyebrow: "AI trading platform",
-  h1: "The AI trading platform that automates your trading",
+  h1: "Automate Trading With the AI-Powered Automated Trading Platform",
   lead:
     "Automated market analysis watches crypto, forex, stocks, commodities and indices around the clock, flags the setups and runs the busywork. You're still in control of every trade.",
   sub:
