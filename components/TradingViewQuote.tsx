@@ -40,11 +40,5 @@ export default function TradingViewQuote({ symbol }: { symbol: string }) {
     container.appendChild(script);
   }, [symbol]);
 
-  return (
-    <div
-      ref={containerRef}
-      className="tradingview-widget-container"
-      style={{ width: "100%", height: "100px" }}
-    />
-  );
+  return <div ref={containerRef} className="tradingview-widget-container" />;
 }

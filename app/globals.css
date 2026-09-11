@@ -52,10 +52,10 @@ h3 {
   font-family: var(--font-display);
 }
 
-/* TradingView single-quote widgets set an inline 126px height when they load,
-   which overrides the container style. Pin the cards to a consistent 100px. */
+/* TradingView single-quote widgets set an inline height when they load, which
+   overrides the container style. Let the card size to its content instead. */
 .tradingview-widget-container {
-  height: 100px !important;
+  height: fit-content !important;
 }
 
 /* Very subtle top fade for the hero - keeps the page light and airy. */
