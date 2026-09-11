@@ -139,7 +139,7 @@ export const markets = {
 export const features = {
   eyebrow: "Platform features",
   title: "Automation tools that do the heavy lifting",
-  body: "Solid Warranture pairs AI trading signals with the risk controls professionals expect, so beginners can start with confidence and experts can move fast.",
+  body: "Solid Warranture pairs AI trading signals and algorithmic trading tools with the risk controls professionals expect, so beginners can start with confidence and experts can move fast.",
   items: [
     {
       title: "AI trading signals",
@@ -148,7 +148,7 @@ export const features = {
     },
     {
       title: "Automated risk controls",
-      text: "Set stop-loss, take-profit and daily limits once, then let the automation do the worrying. A position that breaches your threshold can be closed automatically.",
+      text: "Set stop-loss, take-profit and daily limits once, then let trading automation do the worrying. A position that breaches your threshold can be closed automatically.",
       icon: "shield",
     },
     {
@@ -162,8 +162,8 @@ export const features = {
       icon: "chart",
     },
     {
-      title: "Multi-device access",
-      text: "A responsive web app and mobile experience with push alerts and biometric login, so your portfolio is never out of reach.",
+      title: "Automated trading app",
+      text: "A responsive web app and mobile experience with push alerts and biometric login, so your automated trading keeps running even when you step away from your desk.",
       icon: "device",
     },
     {
@@ -312,6 +312,11 @@ export const faqs: Faq[] = [
     question: "Are there any hidden fees?",
     answer:
       "No. Fees are displayed before you confirm any trade, there are no sign-up fees, and no hidden margins are applied to your positions.",
+  },
+  {
+    question: "What is algorithmic trading?",
+    answer:
+      "Algorithmic trading uses computer programs to follow rules and execute trades automatically instead of placing every order by hand. Solid Warranture applies that idea to the repetitive parts - market watching, signal detection and order routing - while you approve each trade and set the risk limits.",
   },
   {
     question: "How does the AI trading assistant work?",
