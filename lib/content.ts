@@ -36,14 +36,14 @@ export const hero = {
   eyebrow: "AI trading platform",
   h1: "Solid Warranture: The AI-Powered Automated Trading Platform",
   lead:
-    "The AI-powered automated trading platform that monitors live market data around the clock, then either places trades for you or hands you the signals to trade manually. Market exposure without reading charts all day.",
+    "You don't have to watch charts all day. Solid Warranture monitors live market data around the clock, then either places trades for you or hands you the signals to trade manually.",
   sub:
-    "Open an account with a $250 minimum deposit and no subscription fee. Keep full control, withdraw anytime, and trade crypto, forex, equities and commodities from one place.",
+    "Open an account from $250 with no subscription fee. Trade crypto, forex, equities and commodities from one place - keep full control and withdraw anytime.",
   primaryCta: { label: "Start trading", href: "/register" },
   secondaryCta: { label: "See how it works", href: "#how-it-works" },
   proof: [
     "No subscription fee",
-    "2FA & encryption",
+    "Open an account in about 3 minutes",
     "24/7 support",
     "Withdraw anytime",
   ],
@@ -77,6 +77,25 @@ export const whatIs = {
       title: "Tools, not advice",
       text: "Solid Warranture provides technology and information tools only. It does not give personal financial advice, and every decision stays yours.",
     },
+  ],
+} as const;
+
+export const audience = {
+  eyebrow: "Who it's for",
+  title: "Made for people who'd rather not live in front of a screen",
+  body: "If the first column sounds like you, you're in the right place. If the second rings truer, we'll tell you straight - this isn't the right fit.",
+  forLabel: "This is for you if",
+  notForLabel: "Not for you if",
+  forYou: [
+    "You want market exposure but can't watch charts all day.",
+    "You'd rather set your rules once and let the platform watch the markets for you.",
+    "You want clear signals so you can trade yourself, on your own schedule.",
+    "You're done with hidden fees and surprises when you withdraw.",
+  ],
+  notForYou: [
+    "You're after guaranteed returns. Nobody can honestly promise those.",
+    "You'd rather hand over every decision and not take responsibility for your trades.",
+    "You can't afford to lose what you deposit. Trading carries real risk.",
   ],
 } as const;
 
@@ -189,7 +208,7 @@ export const security = {
 
 export const comparison = {
   eyebrow: "Why Solid Warranture",
-  title: "Built to be different",
+  title: "Different where it matters",
   body: "Most trading platforms bury their fees and push beginners into risk they don't understand. Solid Warranture leans the other way - automated trading you can switch on or off, no subscription fee, and you in control of every decision.",
   columns: ["Solid Warranture", "Traditional brokers", "Manual trading"],
   rows: [
