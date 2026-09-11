@@ -142,22 +142,22 @@ export const features = {
   body: "Solid Warranture gives you two ways to trade - let the platform place trades for you, or follow the signals yourself. Either way, you stay in control.",
   items: [
     {
-      title: "Automated trading",
+      title: "Set it once, let it trade",
       text: "Switch on auto-trading and the platform places trades on your behalf, following the rules and risk limits you set. Turn it off any time.",
       icon: "bolt",
     },
     {
-      title: "Manual trading with AI signals",
+      title: "AI signals, your call",
       text: "Prefer to drive? Trade manually with machine-learning signals that flag setups in real time. You decide, the platform executes.",
       icon: "spark",
     },
     {
-      title: "24/7 market monitoring",
+      title: "Setups while you sleep",
       text: "Live data across crypto, forex, equities and commodities is watched around the clock, so opportunities surface while you sleep.",
       icon: "chart",
     },
     {
-      title: "Risk controls",
+      title: "Limits that stay in charge",
       text: "Set stop-loss, take-profit and daily limits once. Your rules stay in charge whether the platform trades for you or you trade manually.",
       icon: "shield",
     },
@@ -294,14 +294,29 @@ export const faqs: Faq[] = [
       "Accounts open with a minimum deposit of $250, and there is no subscription fee. Your deposit is your trading capital, not a fee, and it can be withdrawn at any time.",
   },
   {
+    question: "Why is there a $250 minimum deposit?",
+    answer:
+      "The $250 minimum is your trading capital, not a fee. It's set low enough to start small while leaving your account with enough balance to trade properly. You keep full control of it and can withdraw anytime.",
+  },
+  {
     question: "Is there a subscription fee?",
     answer:
       "No. Solid Warranture has no subscription fee. You fund your account with a $250 minimum deposit, which remains your trading capital.",
   },
   {
+    question: "Why choose Solid Warranture over a traditional broker?",
+    answer:
+      "The main difference is automation and pricing. Auto-trading lets the platform place trades for you, or you can trade manually with AI signals - and there's no subscription fee. Traditional brokers typically charge ongoing fees and expect you to watch the markets yourself.",
+  },
+  {
     question: "Is Solid Warranture safe?",
     answer:
       "Security includes 256-bit TLS encryption, two-factor authentication, segregated operational accounts, KYC identity verification and cold-storage custody for the majority of crypto assets.",
+  },
+  {
+    question: "Can I lose money with automated trading?",
+    answer:
+      "Yes. Automation removes the watching, not the risk. The platform follows the rules and limits you set, but markets move against every strategy sometimes, and you can lose some or all of your deposit. Set stop-loss and daily limits, and only trade money you can afford to lose.",
   },
   {
     question: "How do I withdraw my funds?",
@@ -332,7 +347,7 @@ export const faqs: Faq[] = [
 
 export const cta = {
   title: "Ready to trade without reading charts all day?",
-  body: "Open your account with a $250 minimum deposit and no subscription fee. Let the platform trade for you, or follow the signals yourself across crypto, forex, equities and commodities.",
+  body: "Open an account from $250 - no subscription fee, and your deposit stays your capital to withdraw anytime. Let the platform trade for you, or follow the signals yourself across crypto, forex, equities and commodities.",
   primary: { label: "Open your account", href: "/register" },
   secondary: { label: "Read the FAQ", href: "#faq" },
 } as const;
