@@ -1,5 +1,5 @@
 import { markets } from "@/lib/content";
-import { Container, Card, SectionHeading } from "./ui";
+import { Container, SectionHeading } from "./ui";
 import TradingViewQuote from "./TradingViewQuote";
 
 export default function Markets() {
@@ -14,9 +14,12 @@ export default function Markets() {
 
         <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {markets.items.map((item) => (
-            <Card key={item.symbol}>
+            <div
+              key={item.symbol}
+              className="rounded-2xl border border-border bg-surface p-2 shadow-sm"
+            >
               <TradingViewQuote symbol={item.symbol} />
-            </Card>
+            </div>
           ))}
         </div>
       </Container>
