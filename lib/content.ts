@@ -105,29 +105,15 @@ export const steps: Step[] = [
 
 export const markets = {
   eyebrow: "Markets",
-  title: "Four asset classes, one platform",
-  body: "Trade crypto, forex, equities and commodities - 100+ markets in a single dashboard. Live pricing and one-tap execution without juggling several accounts.",
+  title: "Live market data",
+  body: "Live crypto prices straight from TradingView - six of the most traded pairs, refreshed in real time without reloading the page.",
   items: [
-    {
-      name: "Cryptocurrency",
-      symbol: "₿",
-      text: "Bitcoin, Ethereum, Solana and more than 60 other digital assets with real-time pricing.",
-    },
-    {
-      name: "Forex",
-      symbol: "$",
-      text: "Major, minor and exotic currency pairs with low-latency order routing.",
-    },
-    {
-      name: "Equities",
-      symbol: "▲",
-      text: "Global stocks and equity CFDs on leading exchanges across multiple regions.",
-    },
-    {
-      name: "Commodities",
-      symbol: "◆",
-      text: "Gold, silver, oil and agricultural products with transparent spreads.",
-    },
+    { name: "BTC/USD", symbol: "BINANCE:BTCUSDT" },
+    { name: "ETH/USD", symbol: "BINANCE:ETHUSDT" },
+    { name: "SOL/USD", symbol: "BINANCE:SOLUSDT" },
+    { name: "BNB/USD", symbol: "BINANCE:BNBUSDT" },
+    { name: "XRP/USD", symbol: "BINANCE:XRPUSDT" },
+    { name: "IOTA/USD", symbol: "BINANCE:IOTAUSDT" },
   ],
 } as const;
 
