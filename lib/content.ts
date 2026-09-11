@@ -18,7 +18,7 @@ export type Step = { title: string; description: string };
 export const definition = {
   short:
     "Solid Warranture is an AI trading platform for automated trading across cryptocurrency, forex, stocks, commodities and indices, with transparent pricing and institutional-grade security.",
-  long: "Solid Warranture is an automated trading platform that brings cryptocurrency, forex, stocks, commodities and indices into a single secure account. The AI watches the markets around the clock, flags the setups and runs the busywork - order execution, volatility alerts and portfolio monitoring - so you can automate trading without handing over control. Every trade still needs your approval, and you set the risk limits. Fees are shown before you commit, support is available 24/7, and your data is protected with two-factor authentication and encryption.",
+  long: "Solid Warranture is an automated trading platform that brings cryptocurrency, forex, stocks, commodities and indices into a single secure account. Automated market analysis watches the markets around the clock, flags the setups and runs the busywork - order execution, volatility alerts and portfolio monitoring - so you can automate trading without handing over control. Every trade still needs your approval, and you set the risk limits. Fees are shown before you commit, support is available 24/7, and your data is protected with two-factor authentication and encryption.",
 } as const;
 
 export const nav = {
@@ -34,11 +34,11 @@ export const nav = {
 
 export const hero = {
   eyebrow: "AI trading platform",
-  h1: "Automate your trading with Solid Warranture",
+  h1: "The AI trading platform that automates your trading",
   lead:
-    "The automated trading platform that watches crypto, forex, stocks, commodities and indices around the clock, flags the setups, and runs the busywork. You're still in control of every trade.",
+    "Automated market analysis watches crypto, forex, stocks, commodities and indices around the clock, flags the setups and runs the busywork. You're still in control of every trade.",
   sub:
-    "Set your rules, let the AI watch the charts, and act in a few taps when it spots a setup. No hidden fees, no finance degree required, and real people on hand 24/7 whenever you need them.",
+    "Set your rules, let the AI watch the charts, and act in a few taps when it spots a setup. Smarter trading without the guesswork - no hidden fees, no finance degree required, and real people on hand 24/7 whenever you need them.",
   primaryCta: { label: "Start trading", href: "/register" },
   secondaryCta: { label: "See how it works", href: "#how-it-works" },
   proof: [
@@ -147,7 +147,7 @@ export const features = {
       icon: "spark",
     },
     {
-      title: "Risk controls",
+      title: "Automated risk controls",
       text: "Set stop-loss, take-profit and daily limits once, then let the automation do the worrying. A position that breaches your threshold can be closed automatically.",
       icon: "shield",
     },
@@ -157,8 +157,8 @@ export const features = {
       icon: "bolt",
     },
     {
-      title: "Live analytics",
-      text: "AI-enriched charts, volatility alerts and portfolio numbers in one place - no spreadsheet required.",
+      title: "Automated market analysis",
+      text: "Multi-timeframe charts, volatility alerts and portfolio numbers update on their own, so the analysis happens around the clock - no spreadsheet required.",
       icon: "chart",
     },
     {
