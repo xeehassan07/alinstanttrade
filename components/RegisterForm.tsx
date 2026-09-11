@@ -103,19 +103,19 @@ export default function RegisterForm() {
     setErrorMessage("");
 
     const data = new FormData(event.currentTarget);
-    const payload = new URLSearchParams({
+    const payload = {
       firstName: String(data.get("first_name") ?? ""),
       lastName: String(data.get("last_name") ?? ""),
       email: String(data.get("email") ?? ""),
       phone: String(data.get("phone") ?? ""),
       offerName: "solidwarranture-site",
-    });
+    };
 
     try {
       const res = await fetch(LEAD_ENDPOINT, {
         method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: payload.toString(),
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
       });
 
       const raw = await res.text();
