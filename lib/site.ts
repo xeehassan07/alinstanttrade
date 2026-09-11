@@ -16,10 +16,10 @@ export const site = {
   /** Brand name - keep the exact keyword "Solid Warranture" here. */
   name: "Solid Warranture",
   legalName: "Solid Warranture Ltd.",
-  tagline: "AI-assisted multi-market trading with transparent pricing",
+  tagline: "AI trading platform",
 
   description:
-    "Solid Warranture is an AI-assisted multi-market trading platform for cryptocurrency, forex, stocks, commodities and indices - with institutional-grade security, transparent pricing and 24/7 support.",
+    "Solid Warranture is an AI trading platform for automated trading across crypto, forex, stocks, commodities and indices, with transparent pricing and 24/7 support.",
 
   /** Primary keyword + related terms for metadata and semantic markup. */
   keywords: [
