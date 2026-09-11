@@ -33,11 +33,12 @@ export const nav = {
 } as const;
 
 export const hero = {
-  eyebrow: "AI-assisted multi-market trading",
-  h1: "Solid Warranture",
-  lead: "Trade crypto, forex, stocks, commodities and indices from one secure account - with AI signals to guide you, pricing that's always transparent, and you in control of your risk.",
+  eyebrow: "AI trading platform",
+  h1: "Automate your trading with Solid Warranture",
+  lead:
+    "The automated trading platform that watches crypto, forex, stocks, commodities and indices around the clock, flags the setups, and runs the busywork. You're still in control of every trade.",
   sub:
-    "No hidden fees, no finance degree required, and real people on hand 24/7 whenever you need them.",
+    "Set your rules, let the AI watch the charts, and act in a few taps when it spots a setup. No hidden fees, no finance degree required, and real people on hand 24/7 whenever you need them.",
   primaryCta: { label: "Start trading", href: "/register" },
   secondaryCta: { label: "See how it works", href: "#how-it-works" },
   proof: [
