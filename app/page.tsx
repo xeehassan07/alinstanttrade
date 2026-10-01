@@ -16,10 +16,10 @@ import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Solid Warranture | AI-Powered Automated Trading Platform",
+    absolute: "Al Instant Trade | AI-Powered Automated Trading Platform",
   },
   description:
-    "Solid Warranture is an AI-powered automated trading platform that monitors live market data 24/7 across crypto, forex, equities and commodities - then trades for you or hands you the signals to trade manually. $250 minimum deposit, no subscription fee.",
+    "Al Instant Trade is an AI-powered automated trading platform that monitors live market data 24/7 across crypto, forex, equities and commodities - then trades for you or hands you the signals to trade manually. $250 minimum deposit, no subscription fee.",
 };
 
 export default function Home() {

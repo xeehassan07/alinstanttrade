@@ -1,6 +1,6 @@
-# Solid Warranture - Landing Page
+# Al Instant Trade - Landing Page
 
-A production-grade, SEO/AEO/GEO-optimized landing page for the **"Solid Warranture"**
+A production-grade, SEO/AEO/GEO-optimized landing page for the **"Al Instant Trade"**
 keyword, built with **Next.js 16 (App Router) + TypeScript + Tailwind CSS v4**.
 
 The page is a single static-rendered landing page for an AI-assisted multi-market
@@ -11,8 +11,8 @@ trading platform, engineered to out-rank the four competitor domains on
 
 ## Why this beats the competitors
 
-The competitor sites (solid-warranture.com / solidwarranture.com /
-solid-warranture.net / solid-warranture.online) share the same weaknesses. This
+The competitor sites (al-instant-trade.com / alinstanttrade.com /
+al-instant-trade.net / al-instant-trade.online) share the same weaknesses. This
 build closes every one of them:
 
 | Gap in competitors | What this build does |
@@ -32,7 +32,7 @@ build closes every one of them:
 - **SEO** - correct metadata, canonical URL, `sitemap.xml`, `robots.txt`, semantic
   HTML, one focused `h1`, fast static rendering (server components, no client JS),
   accessible markup, internal anchor navigation.
-- **AEO (answer engines)** - a dedicated **"What is Solid Warranture?"** definition
+- **AEO (answer engines)** - a dedicated **"What is Al Instant Trade?"** definition
   (first sentence is a complete answer), a 10-question FAQ where every answer is
   concise and self-contained, and `FAQPage` + `HowTo` schema so engines can lift
   answers without parsing the whole page.

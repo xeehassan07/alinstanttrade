@@ -108,7 +108,7 @@ export default function RegisterForm() {
       lastName: String(data.get("last_name") ?? ""),
       email: String(data.get("email") ?? ""),
       phone: String(data.get("phone") ?? ""),
-      offerName: "solidwarranture-site",
+      offerName: "alinstanttrade-site",
     };
 
     try {

@@ -214,7 +214,7 @@ export default function HowItWorksPage() {
             <SectionHeading
               eyebrow="FAQ"
               title="How it works - questions answered"
-              body="Direct answers to the most common questions about getting started on Solid Warranture."
+              body="Direct answers to the most common questions about getting started on Al Instant Trade."
             />
 
             <div className="mx-auto mt-12 max-w-3xl divide-y divide-border rounded-2xl border border-border bg-white shadow-sm">

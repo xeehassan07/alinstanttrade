@@ -11,19 +11,19 @@
 
 export const site = {
   /** Canonical production origin. Set NEXT_PUBLIC_SITE_URL in production. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://warranturesolid.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://alinstant-trade.com",
 
-  /** Brand name - keep the exact keyword "Solid Warranture" here. */
-  name: "Solid Warranture",
-  legalName: "Solid Warranture Ltd.",
+  /** Brand name - keep the exact keyword "Al Instant Trade" here. */
+  name: "Al Instant Trade",
+  legalName: "Al Instant Trade Ltd.",
   tagline: "AI trading platform",
 
   description:
-    "Solid Warranture is an AI-powered automated trading platform that monitors live market data 24/7 across crypto, forex, equities and commodities - then either places trades for you or hands you the signals to trade manually. $250 minimum deposit, no subscription fee.",
+    "Al Instant Trade is an AI-powered automated trading platform that monitors live market data 24/7 across crypto, forex, equities and commodities - then either places trades for you or hands you the signals to trade manually. $250 minimum deposit, no subscription fee.",
 
   /** Primary keyword + related terms for metadata and semantic markup. */
   keywords: [
-    "Solid Warranture",
+    "Al Instant Trade",
     "AI trading platform",
     "automated trading",
     "automated trading platform",
@@ -50,15 +50,15 @@ export const site = {
   locale: "en_US",
 
   contact: {
-    email: "support@warranturesolid.com",
+    email: "support@alinstant-trade.com",
     phone: "+44 20 0000 0000",
   },
 
   social: {
-    twitter: "https://twitter.com/solidwarranture",
-    linkedin: "https://linkedin.com/company/solid-warranture",
-    facebook: "https://facebook.com/solidwarranture",
-    telegram: "https://t.me/solidwarranture",
+    twitter: "https://twitter.com/alinstanttrade",
+    linkedin: "https://linkedin.com/company/al-instant-trade",
+    facebook: "https://facebook.com/alinstanttrade",
+    telegram: "https://t.me/alinstanttrade",
   },
 
   /** The year shown in the footer copyright. */

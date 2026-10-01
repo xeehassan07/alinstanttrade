@@ -24,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/solid-warreture-review`,
+      url: `${siteUrl}/al-instant-trade-review`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.9,

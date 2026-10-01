@@ -1,13 +1,13 @@
 ---
 name: content-writing
-description: Humanized, reader-first copywriting and SEO content editing for the Solid Warranture site. Use when writing or rewriting marketing copy, landing pages, or any website content so it reads naturally and sounds like a person, not a template.
+description: Humanized, reader-first copywriting and SEO content editing for the Al Instant Trade site. Use when writing or rewriting marketing copy, landing pages, or any website content so it reads naturally and sounds like a person, not a template.
 ---
 
 # Content Writing - humanized, reader-first copy
 
 Write and edit copy the way a smart, plain-spoken human actually talks - not the
 way an AI template writes. This is the default voice for every word on the
-Solid Warranture site.
+Al Instant Trade site.
 
 ## Golden rules
 
@@ -48,10 +48,10 @@ Replace these on sight:
 - Answer common questions directly in a sentence or two - this is what answer
   engines and generative engines quote.
 - Weave keywords in naturally, never force them. The exact-match phrases
-  "Solid Warranture" and "how it works" belong in the title, H1 and first
+  "Al Instant Trade" and "how it works" belong in the title, H1 and first
   paragraph; everywhere else, write naturally.
 
-## Project guardrails (Solid Warranture)
+## Project guardrails (Al Instant Trade)
 
 - All copy lives in `lib/content.ts` - it is the single source of truth for
   copy, metadata and JSON-LD. Edit the strings there, not in the components.

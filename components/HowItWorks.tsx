@@ -8,7 +8,7 @@ export default function HowItWorks() {
         <SectionHeading
           eyebrow="How it works"
           title="Start trading in four steps"
-          body="From sign-up to your first withdrawal, Solid Warranture keeps the process simple and transparent."
+          body="From sign-up to your first withdrawal, Al Instant Trade keeps the process simple and transparent."
         />
 
         <ol className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

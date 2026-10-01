@@ -11,12 +11,12 @@ import { Container, SectionHeading } from "@/components/ui";
 export const metadata: Metadata = {
   title: reviewArticle.meta.title,
   description: reviewArticle.meta.description,
-  alternates: { canonical: "/solid-warreture-review" },
+  alternates: { canonical: "/al-instant-trade-review" },
   openGraph: {
     ...openGraphImage,
     title: reviewArticle.meta.title,
     description: reviewArticle.meta.description,
-    url: "/solid-warreture-review",
+    url: "/al-instant-trade-review",
     type: "article",
     publishedTime: reviewArticle.meta.datePublished,
     modifiedTime: reviewArticle.meta.dateModified,
@@ -62,7 +62,7 @@ function Cross() {
   );
 }
 
-export default function SolidWarretureReviewPage() {
+export default function AlInstantTradeReviewPage() {
   const page = reviewArticle;
   const published = new Date(
     page.meta.datePublished + "T00:00:00Z",
@@ -83,7 +83,7 @@ export default function SolidWarretureReviewPage() {
           <PageHero
             breadcrumb={[
               { label: "Home", href: "/" },
-              { label: "Solid Warreture review" },
+              { label: "Al Instant Trade review" },
             ]}
             eyebrow={page.eyebrow}
             title={page.h1}

@@ -43,10 +43,10 @@ export default function OpenGraphImage() {
               fontWeight: 700,
             }}
           >
-            S
+            A
           </div>
           <div style={{ color: "#0f172a", fontSize: "28px", fontWeight: 600 }}>
-            Solid Warranture
+            Al Instant Trade
           </div>
         </div>
 

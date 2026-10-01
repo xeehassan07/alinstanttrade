@@ -10,7 +10,7 @@ export default function DashboardMockup() {
         viewBox="0 0 560 470"
         className="h-auto w-full"
         role="img"
-        aria-label="Solid Warranture trading dashboard preview"
+        aria-label="Al Instant Trade trading dashboard preview"
       >
         <defs>
           <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
@@ -38,7 +38,7 @@ export default function DashboardMockup() {
           fontSize="12"
           fill="#94a3b8"
         >
-          Solid Warranture - Dashboard
+          Al Instant Trade - Dashboard
         </text>
 
         {/* KPI tiles */}
