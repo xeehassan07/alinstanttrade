@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import { Sora, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import { site, siteUrl } from "@/lib/site";
 import { SiteJsonLd } from "@/components/JsonLd";
@@ -73,7 +72,7 @@ export const metadata: Metadata = {
     telephone: false,
   },
   verification: {
-    google: "NKxixBzkf1JgcdAetVJ2X9Q9ZLfISJcoqajdXbKujLo",
+    google: "SLZlM8D3QagmLA65V9nNq8FYT8Z65JWFwxQFSG7eQ1g",
   },
 };
 
@@ -93,19 +92,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       >
         <SiteJsonLd />
         {children}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-6Z2D9E98CF"
-          strategy="lazyOnload"
-        />
-        <Script id="google-analytics" strategy="lazyOnload">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-
-            gtag('config', 'G-6Z2D9E98CF');
-          `}
-        </Script>
       </body>
     </html>
   );
