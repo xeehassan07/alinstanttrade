@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Sora, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import { site, siteUrl } from "@/lib/site";
 import { SiteJsonLd } from "@/components/JsonLd";
@@ -92,6 +93,19 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       >
         <SiteJsonLd />
         {children}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-5NMPMQTP51"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-5NMPMQTP51');
+          `}
+        </Script>
       </body>
     </html>
   );
