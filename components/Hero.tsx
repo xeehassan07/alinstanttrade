@@ -1,6 +1,6 @@
 import { hero } from "@/lib/content";
 import { Container } from "./ui";
-import DashboardMockup from "./illustrations/DashboardMockup";
+import RegisterForm from "./RegisterForm";
 
 export default function Hero() {
   return (
@@ -59,7 +59,7 @@ export default function Hero() {
           </div>
 
           <div>
-            <DashboardMockup />
+            <RegisterForm />
           </div>
         </div>
       </Container>
