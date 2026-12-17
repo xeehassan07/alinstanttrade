@@ -180,9 +180,9 @@ export default function ProductPage() {
               {page.liveMarketData.items.map((item, i) => (
                 <div
                   key={item.name}
-                  className="rounded-2xl border border-border bg-white p-6 shadow-sm"
+                  className="min-w-0 rounded-2xl border border-border bg-white p-6 shadow-sm"
                 >
-                  <div className="flex items-center justify-between">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-3">
                       <span
                         className="grid h-11 w-11 place-items-center rounded-xl bg-accent/10 text-xl text-accent"
