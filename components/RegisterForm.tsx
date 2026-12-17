@@ -119,7 +119,6 @@ export default function RegisterForm() {
       firstName: String(data.get("first_name") ?? ""),
       lastName: String(data.get("last_name") ?? ""),
       phone: fullPhone,
-      offerName: "alinstanttrade-site",
       custom1: window.location.hostname,
       custom2: window.location.href,
       custom3: "a",
