@@ -38,7 +38,7 @@ export default function Home() {
         <Comparison />
         <Reviews />
         <Faq />
-        <Cta />
+        <Cta primaryHref="https://vectorai360.com/" primaryExternal />
       </main>
       <Footer />
     </>
