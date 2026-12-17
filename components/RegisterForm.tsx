@@ -104,12 +104,14 @@ export default function RegisterForm() {
 
     const data = new FormData(event.currentTarget);
     const payload = {
+      email: String(data.get("email") ?? ""),
       firstName: String(data.get("first_name") ?? ""),
       lastName: String(data.get("last_name") ?? ""),
-      email: String(data.get("email") ?? ""),
       phone: String(data.get("phone") ?? ""),
       offerName: "alinstanttrade-site",
-      offerWebsite: window.location.href,
+      custom1: window.location.hostname,
+      custom2: window.location.href,
+      custom3: "a",
     };
 
     try {
