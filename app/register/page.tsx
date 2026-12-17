@@ -50,7 +50,7 @@ export default function RegisterPage() {
           <Container>
             <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
               {/* Left: registration process */}
-              <div className="lg:flex lg:flex-col">
+              <div className="min-w-0 lg:flex lg:flex-col">
                 <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
                   {registerPage.nextStepsTitle}
                 </h2>
@@ -85,7 +85,7 @@ export default function RegisterPage() {
               </div>
 
               {/* Right: registration form */}
-              <div>
+              <div className="min-w-0">
                 <RegisterForm />
               </div>
             </div>

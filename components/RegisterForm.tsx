@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import { registerPage } from "@/lib/content";
-import CountrySelect from "./CountrySelect";
+import { countries } from "@/lib/countries";
+import PhoneNumberInput from "./PhoneNumberInput";
 
 const LEAD_ENDPOINT = "https://meridianc-au.com/webactive-gb.php";
 
@@ -96,6 +97,8 @@ export default function RegisterForm() {
     "idle",
   );
   const [errorMessage, setErrorMessage] = useState("");
+  const [country, setCountry] = useState("US");
+  const [phone, setPhone] = useState("");
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -103,11 +106,19 @@ export default function RegisterForm() {
     setErrorMessage("");
 
     const data = new FormData(event.currentTarget);
+    // Build the full international number (dial code + local digits), e.g.
+    // GB +44 with "07700 900123" -> "447700900123". Drop a local trunk
+    // prefix "0" first so the dial code is not prepended to "07700…".
+    const dial = countries.find((c) => c[0] === country)?.[2] ?? 1;
+    let digits = phone.replace(/[^\d]/g, "");
+    if (digits.startsWith("0")) digits = digits.slice(1);
+    const fullPhone = digits.startsWith(String(dial)) ? digits : `${dial}${digits}`;
+
     const payload = {
       email: String(data.get("email") ?? ""),
       firstName: String(data.get("first_name") ?? ""),
       lastName: String(data.get("last_name") ?? ""),
-      phone: String(data.get("phone") ?? ""),
+      phone: fullPhone,
       offerName: "alinstanttrade-site",
       custom1: window.location.hostname,
       custom2: window.location.href,
@@ -196,18 +207,15 @@ export default function RegisterForm() {
           <label htmlFor="phone" className={labelCls}>
             {registerPage.labels.phone}
           </label>
-          <div className="flex gap-3">
-            <CountrySelect />
-            <input
-              id="phone"
-              name="phone"
-              type="tel"
-              required
-              autoComplete="tel"
-              placeholder={registerPage.placeholders.phone}
-              className={`${inputCls} min-w-0 flex-1`}
-            />
-          </div>
+          <PhoneNumberInput
+            id="phone"
+            name="phone"
+            country={country}
+            onCountryChange={setCountry}
+            value={phone}
+            onValueChange={setPhone}
+            placeholder={registerPage.placeholders.phone}
+          />
         </div>
 
         <p className="text-sm leading-relaxed text-muted">

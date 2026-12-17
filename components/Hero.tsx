@@ -7,7 +7,7 @@ export default function Hero() {
     <section id="top" className="hero-modern">
       <Container className="py-16 sm:py-24">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-          <div>
+          <div className="min-w-0">
             <span className="inline-flex items-center gap-2 rounded-full border border-border bg-white px-4 py-1.5 text-xs font-medium text-muted">
               <span className="h-1.5 w-1.5 rounded-full bg-accent" />
               {hero.eyebrow}
@@ -58,7 +58,7 @@ export default function Hero() {
             </ul>
           </div>
 
-          <div>
+          <div className="min-w-0">
             <RegisterForm />
           </div>
         </div>
